@@ -1,10 +1,10 @@
 ## 1.2 (in progress)
-* new theme SilverBlue
+* new theme Simple
 * copying values from results table cell
 * version label at bottom of welcome page
-* browsing data by rows
-* additional data (column clock,ttl) visible on browse pages
-* slice search redesigned...
+* browsing with predicate and key range
+* additional data (clock,ttl) visible on browse pages
+* fixed bug with browsing super column familes
 
 ## 1.1
 * Configuration stored in H2 local db. Since now you can ommit helenos.properties file. It's ignored.
