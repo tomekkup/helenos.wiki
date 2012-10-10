@@ -1,8 +1,9 @@
 ## 1.2 (in progress)
 * new theme Simple
-* copying values from results table cell
+* copying values from results tree cell
 * version label at bottom of welcome page
 * browsing with predicate and key range
+* removed browsing by single column
 * additional data (clock,ttl) visible on browse pages
 * fixed bug with browsing super column familes
 
