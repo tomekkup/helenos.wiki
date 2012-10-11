@@ -6,6 +6,7 @@
 * removed browsing by single column
 * additional data (clock,ttl) visible on browse pages
 * fixed bug with browsing super column familes
+* added support for Resin
 
 ## 1.1
 * Configuration stored in H2 local db. Since now you can ommit helenos.properties file. It's ignored.
