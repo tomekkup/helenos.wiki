@@ -1,12 +1,13 @@
 ## 1.2 (in progress)
 * new theme Simple
-* copying values from results tree cell
+* copying values from results tree cells
 * version label at bottom of welcome page
 * browsing with predicate and key range
 * removed browsing by single column
 * additional data (clock,ttl) visible on browse pages
 * fixed bug with browsing super column familes
 * added support for Resin
+* copying values from any table widgets
 
 ## 1.1
 * Configuration stored in H2 local db. Since now you can ommit helenos.properties file. It's ignored.
