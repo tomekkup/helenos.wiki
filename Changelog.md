@@ -1,4 +1,7 @@
-## 1.2 (in progress)
+## 1.3 (in progress)
+* ...
+
+## 1.2
 * new theme Simple
 * copying values from results tree cells
 * version label at bottom of welcome page
