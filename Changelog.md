@@ -1,5 +1,10 @@
 ## 1.3 (in progress)
-* ...
+* upgraded Qx version (2.1)
+* upgraded Dialog contribution to newest version
+* removed Dialog contrib from source directory
+* updated documentation
+* added custom build tasks (frontend part)
+* implemented authentication
 
 ## 1.2
 * new theme Simple
