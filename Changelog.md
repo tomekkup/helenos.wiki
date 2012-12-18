@@ -4,7 +4,8 @@
 * removed Dialog contrib from source directory
 * updated documentation
 * added custom build tasks (frontend part)
-* implemented authentication
+* implemented authentication to open new functionalities in future
+* changed default consistency level from ONE to QUORUM !
 
 ## 1.2
 * new theme Simple
