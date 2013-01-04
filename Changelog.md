@@ -7,7 +7,8 @@
 * implemented authentication to open new functionalities in future
 * changed default consistency level from ONE to QUORUM !
 * support for CQL queries
-* implemented authentication layer (with user permissions) - very basic.
+* implemented authentication layer (with user permissions) - very basic
+* downloads section moved to SourceForge
 
 ## 1.2
 * new theme Simple
