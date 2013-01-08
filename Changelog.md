@@ -1,4 +1,6 @@
-## 1.3 (in progress)
+## 1.4 (in progress)
+
+## 1.3
 * upgraded Qx version (2.1)
 * upgraded Dialog contribution to newest version
 * removed Dialog contrib from source directory
