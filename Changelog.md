@@ -9,6 +9,7 @@
 * support for CQL queries
 * implemented authentication layer (with user permissions) - very basic
 * downloads section moved to SourceForge
+* fixed reported issues (new produced ;))
 
 ## 1.2
 * new theme Simple
