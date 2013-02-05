@@ -1,4 +1,6 @@
 ## 1.4 (in progress)
+* results pagination
+* queries history :)
 
 ## 1.3
 * upgraded Qx version (2.1)
