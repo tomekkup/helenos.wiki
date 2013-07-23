@@ -1,7 +1,9 @@
 ## 1.4 (in progress)
 * results pagination
-* cluster authentication
+* serializers support
+* consistency level support
 * queries history ?
+* posibility to set own default host (when localhost is not running)
 
 ## 1.3
 * upgraded Qx version (2.1)
