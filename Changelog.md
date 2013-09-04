@@ -1,9 +1,13 @@
+## 1.5 (in future)
+* custom serializers support
+* queries history ?
+
 ## 1.4 (in progress)
 * results pagination
-* serializers support
 * consistency level support
-* queries history ?
 * posibility to set own default host (when localhost is not running)
+* default limit added to cql query
+* user roles to disable schema modification for specific users
 
 ## 1.3
 * upgraded Qx version (2.1)
