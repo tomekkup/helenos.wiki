@@ -8,7 +8,7 @@
 * posibility to set own default host (when localhost is not running)
 * default limit added to cql query
 * user roles to disable schema modification for specific users
-* row TTL shows in as human readable
+* row clock shows in as human readable
 
 ## 1.3
 * upgraded Qx version (2.1)
