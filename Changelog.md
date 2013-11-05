@@ -9,6 +9,7 @@
 * default limit added to cql query
 * user roles to disable schema modification for specific users
 * row clock shows in as human readable
+* Qx upgraded to 2.1.2
 
 ## 1.3
 * upgraded Qx version (2.1)
