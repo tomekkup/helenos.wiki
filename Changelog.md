@@ -1,8 +1,10 @@
-## 1.5 (in future)
+## 1.6 (in future)
 * custom serializers support
-* queries history ?
 
-## 1.4 (in progress)
+## 1.5
+* cluster authentication support
+
+## 1.4
 * upgraded Qx version (2.1.2)
 * results pagination
 * consistency level support
