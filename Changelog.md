@@ -3,6 +3,7 @@
 
 ## 1.5
 * cluster authentication support
+* database engine upgrade (from H2 to Derby)
 
 ## 1.4
 * upgraded Qx version (2.1.2)
