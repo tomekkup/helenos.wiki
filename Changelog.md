@@ -1,5 +1,8 @@
-## 1.6 (in future)
-* custom serializers support
+## 1.6 (soon)
+* upgraded to Qooxdoo 4.0
+* compatible with Cassandra 2
+* removed Browse page (now you have to use CQL)
+* many other improvements and bugs fixed
 
 ## 1.5
 * cluster authentication support
