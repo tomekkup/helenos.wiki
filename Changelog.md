@@ -1,8 +1,8 @@
 ## 1.6 (soon)
-* upgraded to Qooxdoo 4.0
-* compatible with Cassandra 2
+* frontend api upgrade (now use  Qooxdoo 4.0)
+* maven profiles added to handle different cassandra versions (2 vs 3)
 * removed Browse page (now you have to use CQL)
-* many other improvements and bugs fixed
+* many other improvements and bugs fixes
 
 ## 1.5
 * cluster authentication support
